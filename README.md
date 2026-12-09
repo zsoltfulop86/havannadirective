@@ -2,7 +2,7 @@
 
 Official studio website for [havannadirective.com](https://havannadirective.com), designed as a dependency-free static site for GitHub Pages.
 
-The `/sszr/` page links to Steam and explains where players can find Skyscraper Security: Zombie Rain rankings and achievements. It makes no requests to the legacy records API.
+The `/sszr/` page links to Steam and explains where players can find Zombie Rain: Skyscraper Security rankings and achievements. It makes no requests to the legacy records API.
 
 The `/legal/` and `/privacy/` pages provide the studio's English legal notice and website privacy information. Their complete Hungarian translations are under `/hu/impresszum/` and `/hu/adatvedelem/`. The more specific `/sszr/privacy/` notice covers Steam features, local saves, and legacy records from earlier builds.
 
